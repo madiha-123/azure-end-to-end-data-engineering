@@ -1,27 +1,11 @@
-# azure-end-to-end-data-engineering
 Azure End-to-End Data Engineering Pipeline
 
 An end-to-end cloud data engineering solution built on Microsoft Azure using Azure Data Factory (ADF), Azure Data Lake Storage Gen2 (ADLS Gen2), and Azure Databricks (PySpark, Delta Lake, Delta Live Tables, and Structured Streaming) following the Medallion Architecture.
 
 Architecture Overview
 
-Hide Code
+Show Code
 Download diagram SVG
-ASCII
-[GitHub / Raw Sources]
-         |
-         v (ADF: GitToBronze & DataLakeIngestion)
-[ADLS Gen2 - Bronze Layer (Raw JSON / CSV)]
-         |
-         v (Databricks: 01_bronze_ingestion.py)
-[Delta Lake - Bronze Tables]
-         |
-         v (Databricks: 02_silver_transformations.py)
-[Delta Lake - Silver Tables (Cleaned & Standardized)]
-         |
-         v (Databricks: 03_gold_dlt_pipeline.py & 04_streaming_cdc.py)
-[Delta Lake - Gold Layer (Business Aggregations & CDC)]
-Use code with caution.
 
 Repository Structure
 
