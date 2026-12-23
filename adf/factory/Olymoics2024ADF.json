@@ -1,0 +1,15 @@
+{
+	"name": "Olymoics2024ADF",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "45a268e1-b09d-4c58-94ea-6042815585a9",
+		"tenantId": "96610102-193b-4d61-aa6f-667becfe1d32"
+	}
+}

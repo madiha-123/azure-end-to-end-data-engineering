@@ -1,0 +1,12 @@
+{
+	"name": "datalakeLS",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://olympics2024dl.dfs.core.windows.net/",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEFCOTcyNDZFLTE5N0QtNDhDQS1CMkM1LTkyQjJENDE1QzNFN19hZjI1OTY5NC0wNGM0LTRmZjYtOGNkYi1mYTNlNGY5Mjc4OGYiDQp9"
+		}
+	}
+}
