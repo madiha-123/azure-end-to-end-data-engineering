@@ -1,0 +1,8 @@
+{
+  "$schema": "https://azure.com",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "factoryName": { "value": "Olymoics2024ADF" },
+    "datalakeLS_properties_typeProperties_url": { "value": "https://windows.net" }
+  }
+}

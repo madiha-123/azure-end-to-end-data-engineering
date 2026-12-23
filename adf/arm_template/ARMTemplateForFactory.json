@@ -1,0 +1,33 @@
+{
+  "$schema": "https://azure.com",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "factoryName": {
+      "type": "string",
+      "defaultValue": "Olymoics2024ADF",
+      "metadata": { "description": "Azure Data Factory instance name" }
+    },
+    "datalakeLS_properties_typeProperties_url": {
+      "type": "string",
+      "defaultValue": "https://windows.net"
+    }
+  },
+  "resources": [
+    {
+      "name": "[concat(parameters('factoryName'), '/GitToBronze')]",
+      "type": "Microsoft.DataFactory/factories/pipelines",
+      "apiVersion": "2018-06-01",
+      "properties": {
+        "description": "Metadata-driven ingestion pipeline from GitHub to ADLS Gen2 Bronze layer"
+      }
+    },
+    {
+      "name": "[concat(parameters('factoryName'), '/DataLakeIngestion')]",
+      "type": "Microsoft.DataFactory/factories/pipelines",
+      "apiVersion": "2018-06-01",
+      "properties": {
+        "description": "Dynamic multi-dataset ingestion pipeline into ADLS Gen2"
+      }
+    }
+  ]
+}
