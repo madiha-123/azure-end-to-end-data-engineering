@@ -1,8 +1,18 @@
 {
-  "$schema": "https://azure.com",
-  "contentVersion": "1.0.0.0",
-  "parameters": {
-    "factoryName": { "value": "Olymoics2024ADF" },
-    "datalakeLS_properties_typeProperties_url": { "value": "https://windows.net" }
-  }
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "Olymoics2024ADF"
+		},
+		"datalakeLS_accountKey": {
+			"value": ""
+		},
+		"datalakeLS_properties_typeProperties_url": {
+			"value": "https://olympics2024dl.dfs.core.windows.net/"
+		},
+		"gitLS_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com"
+		}
+	}
 }
